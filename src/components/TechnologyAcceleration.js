@@ -3,19 +3,19 @@ import React from "react";
 function TechnologyAcceleration() {
   return (
     <div
-      className="flex max-w-5xl h-64 mb-20 pt-5 px-8 bg-cover bg-no-repeat justify-between"
+      className="flex max-w-5xl mb-20 px-8 py-10 bg-cover bg-no-repeat justify-between items-center"
       style={{
         backgroundImage: "url('./images/Rectangle_346568744.png')",
         backgroundSize: "auto 100%",
       }}
     >
-      <div className="grid">
+      <div className="grid gap-3">
         <h3
           className="text-small_title font-bold bg-cover bg-no-repeat"
           style={{
             backgroundImage: "url('./images/Rectangle_346568748.png')",
             backgroundSize: "auto 15px",
-            backgroundPosition: "left 55%",
+            backgroundPosition: "left 85%",
           }}
         >
           Technology Acceleration
@@ -39,8 +39,8 @@ function TechnologyAcceleration() {
       <img
         src="./images/image_12976.png"
         alt="Full-stack Consulting"
-        className="self-center mr-20"
-        style={{ height: "70%" }}
+        className="self-center"
+        style={{ height: "30%" }}
       ></img>
     </div>
   );

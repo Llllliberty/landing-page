@@ -3,7 +3,7 @@ import React from "react";
 function ProductIncubation() {
   return (
     <div
-      className="flex max-w-5xl h-64 mb-20 pt-5 px-8 bg-cover bg-no-repeat justify-between"
+      className="flex max-w-5xl mb-20 pt-3 py-3 px-8 bg-cover bg-no-repeat justify-between items-center"
       style={{
         backgroundImage: "url('./images/Rectangle_346568744(2).png')",
         backgroundSize: "auto 100%",
@@ -14,15 +14,15 @@ function ProductIncubation() {
         src="./images/image_12975.png"
         alt="Full-stack Consulting"
         className="self-center ml-20"
-        style={{ height: "85%" }}
+        style={{ height: "60%" }}
       ></img>
-      <div className="grid text-right">
+      <div className="grid text-right gap-3">
         <h3
           className="text-small_title font-bold bg-cover bg-no-repeat"
           style={{
             backgroundImage: "url('./images/Rectangle_346568748.png')",
             backgroundSize: "auto 15px",
-            backgroundPosition: "right 55%",
+            backgroundPosition: "right 85%",
           }}
         >
           Product Incubation

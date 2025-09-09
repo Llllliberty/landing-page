@@ -2,10 +2,19 @@ import React from "react";
 import FullstackConsulting from "./FullstackConsulting";
 import TechnologyAcceleration from "./TechnologyAcceleration";
 import ProductIncubation from "./ProductIncubation";
+import DedicatedDevelopment from "./DedicatedDevelopment";
 
 function Services() {
   return (
-    <div className="bg-background justify-center border-box h-[300vh] justify-items-center">
+    <div
+      className="bg-background justify-center border-box justify-items-center py-3 bg-no-repeat"
+      style={{
+        backgroundImage:
+          "url('/images/Mask_group@2x(4).png'), url('/images/Mask_group@2x(6).png'), url('/images/Mask_group@2x(7).png')",
+        backgroundPosition: "right top, right 85%, left 55%",
+        backgroundSize: "28% auto, 12% auto, 15% auto",
+      }}
+    >
       <div className="max-w-5xl mb-20 pt-10">
         <div
           className="flex bg-no-repeat mb-1"
@@ -33,6 +42,7 @@ function Services() {
         <FullstackConsulting />
         <ProductIncubation />
         <TechnologyAcceleration />
+        <DedicatedDevelopment />
       </section>
     </div>
   );
